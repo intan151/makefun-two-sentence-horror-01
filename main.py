@@ -19,6 +19,13 @@ ENTRY = (
 )
 
 
+def _sentence_count(text: str) -> int:
+    # A sentence ends at a terminator followed by a space or end of text;
+    # abbreviations are not used in this entry, so a plain terminator
+    # count is exact here.
+    return sum(1 for ch in text if ch in ".!?")
+
+
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
@@ -29,7 +36,7 @@ def main() -> None:
     assert written == ENTRY, "entry.txt does not match ENTRY"
     assert 1 <= len(written) <= MAX_CHARS, "entry must be 1-400 characters"
     assert written.strip(), "entry must not be only whitespace"
-    assert written.count(".") == 2, "entry must be exactly two sentences"
+    assert _sentence_count(written) == 2, "entry must be exactly two sentences"
 
 
 if __name__ == "__main__":
