@@ -8,9 +8,9 @@ Entry for the [make.fun bounty "Two-Sentence Horror"](https://make.fun/c/u-surot
 
 ## The entry
 
-> The hospice nurse told me my grandmother's final words were 'thank you for staying,' and I have replayed the recording a hundred times to be sure. I have never once been to her room, and the voice on the recording is mine.
+> My daughter begged me to check under her bed for monsters, so I looked and found nothing but dust. Then she whispered, "Daddy, the monster isn't under the bed anymore — it's standing right behind you, wearing your face."
 
-(222 characters, exactly two sentences.)
+(220 characters, exactly two sentences.)
 
 ## How it works
 
